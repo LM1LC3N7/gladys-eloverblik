@@ -35,3 +35,5 @@ Apache-2.0 ([LICENSE](LICENSE)). Written from the official API description of
 Eloverblik; the Python client pyeloverblik (Apache-2.0) was read as an
 example, none of its code is used: see
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+Eloverblik and its logo are trademarks of Energinet. This integration is unofficial and is not affiliated with, endorsed or sponsored by Energinet.

@@ -86,3 +86,4 @@
 - **Energy contracts**: none of its own; the Danish delegated contract of
   gladys-energi-data-service prices this consumption. What the engine cannot
   express (Danish tariffs priced by the integration itself) is left to it.
+- 2026-12-08 — Logo: permitted; no terms page readable on https://eloverblik.dk (Angular app; the app's own texts name Energinet as the operator, no clause on logos or marks); logo = https://eloverblik.dk/assets/images/logo.svg (header logo, read in the app's code); holder Energinet read in the app's texts.

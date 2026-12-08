@@ -142,3 +142,5 @@ son numéro), le dernier jour complet.
 
 Données : Eloverblik, Energinet DataHub, les données de votre propre compteur,
 lues avec le jeton que vous avez créé.
+
+Eloverblik et son logo sont des marques d'Energinet. Cette intégration est non officielle, sans lien avec Energinet ni approuvée par Energinet.

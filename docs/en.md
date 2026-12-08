@@ -129,3 +129,5 @@ metering point (named by a keyed hash, never its id), the last complete day.
 
 Data: Eloverblik, Energinet DataHub, your own meter data, read with the token
 you created.
+
+Eloverblik and its logo are trademarks of Energinet. This integration is unofficial and is not affiliated with, endorsed or sponsored by Energinet.
