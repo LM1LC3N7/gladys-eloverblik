@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-08
+
 ### Changed
 
 - Cover: the official logo of Eloverblik (with its trademark notice)
@@ -48,6 +50,7 @@ the notes of the version's GitHub Release.
 - A test button: a data access token and the list of the metering points.
 - The manifest declares `countries: ["DK"]` (Gladys 5.3.0 or later).
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-eloverblik/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-eloverblik/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-eloverblik/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-eloverblik/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-eloverblik/releases/tag/v0.1.1

@@ -1,6 +1,6 @@
 {
   "name": "gladys-eloverblik",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "private": true,
   "description": "Danish electricity meters for Gladys Assistant through the official Eloverblik customer API: the hourly consumption of each metering point, published after the fact into the energy monitoring. Read-only. Unofficial, not affiliated with Energinet.",
   "type": "module",
